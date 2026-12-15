@@ -4,6 +4,15 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **[Documentation](https://metarpc.github.io/CurlCopier/) · [Quickstart](https://metarpc.github.io/CurlCopier/quickstart/) · [Authentication](https://metarpc.github.io/CurlCopier/authentication/) · [API reference](https://metarpc.github.io/CurlCopier/reference/)**
 
+**Check access before copying.** [List your copiers with cURL](https://mrpc.pro/sdks/curl?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
+
+<details>
+<summary>Read-only guide in 16 languages</summary>
+
+[English](https://mrpc.pro/sdks/curl?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_en#copier) · [Русский](https://mrpc.pro/sdks/curl?lang=ru&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_ru#copier) · [中文](https://mrpc.pro/sdks/curl?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_zh#copier) · [日本語](https://mrpc.pro/sdks/curl?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_ja#copier) · [한국어](https://mrpc.pro/sdks/curl?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_ko#copier) · [Español](https://mrpc.pro/sdks/curl?lang=es&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_es#copier) · [हिन्दी](https://mrpc.pro/sdks/curl?lang=hi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_hi#copier) · [Français](https://mrpc.pro/sdks/curl?lang=fr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_fr#copier) · [العربية](https://mrpc.pro/sdks/curl?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_ar#copier) · [Português](https://mrpc.pro/sdks/curl?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_pt#copier) · [ไทย](https://mrpc.pro/sdks/curl?lang=th&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_th#copier) · [বাংলা](https://mrpc.pro/sdks/curl?lang=bn&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_bn#copier) · [اردو](https://mrpc.pro/sdks/curl?lang=ur&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_ur#copier) · [Tiếng Việt](https://mrpc.pro/sdks/curl?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_vi#copier) · [Türkçe](https://mrpc.pro/sdks/curl?lang=tr&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_tr#copier) · [Bahasa Indonesia](https://mrpc.pro/sdks/curl?lang=id&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_id#copier)
+
+</details>
+
 ## Install from source
 
 Requires cURL 7.76+ and Bash, or PowerShell 5.1+.
