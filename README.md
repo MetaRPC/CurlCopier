@@ -6,6 +6,8 @@ Authenticate, configure a master–follower relationship, inspect its state, pau
 
 **Check access before copying.** [List your copiers with cURL](https://mrpc.pro/sdks/curl?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=curlcopier_en#copier) using a server-side API key. An empty list can be valid. This example does not start copying or submit orders.
 
+In VS Code, use the [read-only Bash snippet](https://github.com/MetaRPC/MetaRPC/tree/main/editor) `mrpc-copier` to check the copier list. It prints only the HTTP status.
+
 <details>
 <summary>Read-only guide in 16 languages</summary>
 
